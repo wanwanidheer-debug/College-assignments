@@ -1,0 +1,26 @@
+# Programming and Problem Solving (PPS) - C Assignments
+
+C lab assignment solutions for **Programming and Problem Solving (CSE1PF01A)** at **MIT-WPU**.
+
+## Included Assignments
+
+| Assignment No. | File Name | Topic / Problem Statement |
+| :--- | :--- | :--- |
+| **01** | `Assignment_01_Gmail_Login_Simulation.c` | Gmail account login workflow simulation (Algorithm/Flowchart) |
+| **02** | `Assignment_02_Largest_Of_Three.c` | Find the largest among three numbers |
+| **03** | `Assignment_03_Arithmetic_Calculator.c` | Menu-driven basic arithmetic calculator using `switch-case` |
+| **04** | `Assignment_04_Matrix_Addition_Subtraction.c` | Perform addition and subtraction of two matrices |
+| **05** | `Assignment_05_String_Operations.c` | Menu-driven string operations using built-in `<string.h>` functions |
+| **06** | `Assignment_06_Factorial_Recursion.c` | Compute factorial of a number with and without recursion |
+| **07** | `Assignment_07_Student_Array_Of_Structures.c` | Student details and result calculation using array of structures |
+| **08** | `Assignment_08_Swap_Using_Pointers.c` | Swap two numbers using pointers (Call by Reference) |
+| **09** | `Assignment_09_File_Copy.c` | Copy contents of one file to another using File Handling |
+| **10** | `Assignment_10_Yearly_Calendar.c` | Print the month-by-month calendar for a given year |
+
+## How to Compile & Run
+
+Using `gcc`:
+```bash
+gcc Assignment_04_Matrix_Addition_Subtraction.c -o matrix_ops
+./matrix_ops
+```
