@@ -1,0 +1,27 @@
+/*
+ * Course: Programming and Problem Solving (MIT-WPU)
+ * Assignment No: 02
+ * Problem Statement: Write a C program (based on algorithm and flowchart) to find the largest among three numbers.
+ */
+
+#include <stdio.h>
+
+int main() {
+    double num1, num2, num3;
+
+    printf("Enter any three numbers: ");
+    if (scanf("%lf %lf %lf", &num1, &num2, &num3) != 3) {
+        printf("Invalid input.\n");
+        return 1;
+    }
+
+    if (num1 >= num2 && num1 >= num3) {
+        printf("Largest number = %.2lf\n", num1);
+    } else if (num2 >= num1 && num2 >= num3) {
+        printf("Largest number = %.2lf\n", num2);
+    } else {
+        printf("Largest number = %.2lf\n", num3);
+    }
+
+    return 0;
+}
