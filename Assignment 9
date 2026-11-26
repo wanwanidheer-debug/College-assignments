@@ -1,0 +1,47 @@
+/*
+ * Course: Programming and Problem Solving (MIT-WPU)
+ * Assignment Number: 9
+ * Problem Statement: Write a C program to copy contents of one file to another using File handling.
+ */
+
+#include <stdio.h>
+#include <stdlib.h>
+
+int main() {
+    FILE *fptr1, *fptr2;
+    char sourceFile[100], destFile[100];
+    int c;
+
+    printf("Enter the filename to open for reading: ");
+    scanf("%99s", sourceFile);
+
+    // Open source file for reading
+    fptr1 = fopen(sourceFile, "r");
+    if (fptr1 == NULL) {
+        printf("Cannot open file %s\n", sourceFile);
+        exit(1);
+    }
+
+    printf("Enter the filename to open for writing: ");
+    scanf("%99s", destFile);
+
+    // Open destination file for writing
+    fptr2 = fopen(destFile, "w");
+    if (fptr2 == NULL) {
+        printf("Cannot open file %s\n", destFile);
+        fclose(fptr1);
+        exit(1);
+    }
+
+    // Read contents from source file and write to destination file
+    while ((c = fgetc(fptr1)) != EOF) {
+        fputc(c, fptr2);
+    }
+
+    printf("Contents copied to %s\n", destFile);
+
+    fclose(fptr1);
+    fclose(fptr2);
+
+    return 0;
+}
